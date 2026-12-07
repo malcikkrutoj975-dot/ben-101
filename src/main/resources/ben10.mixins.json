@@ -1,0 +1,11 @@
+{
+  "required": true,
+  "package": "com.ben10.mixin.client",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "PlayerEntityRendererMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

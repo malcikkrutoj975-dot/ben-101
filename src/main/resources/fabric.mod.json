@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "ben10",
+  "version": "${version}",
+  "name": "Ben 10: Omnitrix",
+  "description": "Омнитрикс из Бена 10: превращайся в Жара, Силача, Ускорителя, Алмаза и Стрекозу с уникальными моделями, эффектами и способностями.",
+  "authors": ["You"],
+  "license": "MIT",
+  "icon": "assets/ben10/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.ben10.Ben10Mod"],
+    "client": ["com.ben10.client.Ben10Client"]
+  },
+  "mixins": ["ben10.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
